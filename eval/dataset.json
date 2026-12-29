@@ -1,0 +1,22 @@
+[
+  { "question": "How many days of annual leave do I get?", "expectedSource": "leave-policy.md" },
+  { "question": "Can unused vacation days be carried over to next year?", "expectedSource": "leave-policy.md" },
+  { "question": "When do I need a doctor's note?", "expectedSource": "leave-policy.md" },
+  { "question": "How long is paternity leave?", "expectedSource": "leave-policy.md" },
+  { "question": "Which days do I have to be in the office?", "expectedSource": "remote-work.md" },
+  { "question": "Can I work from another country?", "expectedSource": "remote-work.md" },
+  { "question": "Is there money for a home office chair?", "expectedSource": "remote-work.md" },
+  { "question": "When will my expense claim be paid?", "expectedSource": "expense-policy.md" },
+  { "question": "Can I fly business class?", "expectedSource": "expense-policy.md" },
+  { "question": "How much can I spend on courses and conferences?", "expectedSource": "expense-policy.md" },
+  { "question": "How long is the probation period?", "expectedSource": "onboarding.md" },
+  { "question": "When do new engineers get production access?", "expectedSource": "onboarding.md" },
+  { "question": "How fast must on-call respond to a SEV1?", "expectedSource": "incident-response.md" },
+  { "question": "Who writes the postmortem and by when?", "expectedSource": "incident-response.md" },
+  { "question": "How should list endpoints paginate?", "expectedSource": "api-guidelines.md" },
+  { "question": "What HTTP status code should a rate limited request return?", "expectedSource": "api-guidelines.md" },
+  { "question": "Tôi được nghỉ phép năm bao nhiêu ngày?", "expectedSource": "leave-policy.md" },
+  { "question": "Làm việc từ nước ngoài tối đa bao lâu?", "expectedSource": "remote-work.md" },
+  { "question": "Thời gian thử việc kéo dài bao lâu?", "expectedSource": "onboarding.md" },
+  { "question": "Phụ cấp trực on-call mỗi tuần là bao nhiêu?", "expectedSource": "incident-response.md" }
+]
